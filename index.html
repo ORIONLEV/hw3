@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lazy Loading Demo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Галерея з лінивим завантаженням</h1>
+        <p>Прокрутіть вниз, щоб побачити магію</p>
+    </header>
+
+    <section>
+        <div class="img-container">
+            <img class="lazy-image" src="https://img.goodfon.ru/wallpaper/big/d/1c/smailiki-zheltye-shary-ulybki.webp" 
+                 data-src="https://www.goodfon.ru/mood/wallpaper-smailiki-zheltye-shary-ulybki.html" alt=" 1">
+            <button class="load-btn">Завантажити зараз</button>
+        </div>
+    </section>
+
+    <section>
+        <div class="img-container">
+            <img class="lazy-image" src="https://img.goodfon.ru/wallpaper/big/d/1c/smailiki-zheltye-shary-ulybki.webp" 
+                 data-src="https://www.goodfon.ru/mood/wallpaper-smailiki-zheltye-shary-ulybki.html" alt=" 2">
+            <button class="load-btn">Завантажити зараз</button>
+        </div>
+    </section>
+
+    <section>
+        <div class="img-container">
+            <img class="lazy-image" src="https://img.goodfon.ru/wallpaper/big/d/1c/smailiki-zheltye-shary-ulybki.webp" 
+                 data-src="https://www.goodfon.ru/mood/wallpaper-smailiki-zheltye-shary-ulybki.html" alt=" 3">
+            <button class="load-btn">Завантажити зараз</button>
+        </div>
+    </section>
+
+    <script src="./script.js"></script>
+</body>
+</html>
